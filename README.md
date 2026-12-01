@@ -125,3 +125,12 @@ This project is developed for educational and portfolio purposes. Attrition pred
 **Naida Krishna**
 
 GitHub: [naida-ku](https://github.com/naida-ku)
+
+
+## 📸 Project Screenshots
+
+### Dashboard Home
+![CareerPulse AI Dashboard Home](screenshots/dashboard_home.png)
+
+### Dashboard Overview
+![CareerPulse AI Dashboard Overview](screenshots/dashboard_overview.png)
