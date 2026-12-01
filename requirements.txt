@@ -1,0 +1,15 @@
+
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn
+plotly
+sqlalchemy
+psycopg2-binary
+jupyter
+notebook
+openpyxl
+shap
