@@ -1,5 +1,7 @@
 # CareerPulse AI – Employee Attrition Analytics
+## 🚀 Live Demo
 
+[Click here to explore CareerPulse AI](https://careerpulse-ai-k3emhkbxvh3gea7o54udvi.streamlit.app)
 An end-to-end HR analytics and machine learning project designed to analyze employee attrition, identify workforce trends, and predict employee turnover using historical HR data.
 
 ## 📌 Project Overview
